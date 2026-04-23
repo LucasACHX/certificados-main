@@ -1,0 +1,23 @@
+# Configuración local
+.env
+config.local.php
+
+# Logs y archivos temporales
+logs/
+*.log
+tmp/
+temp/
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Backup
+*.bak
+*.backup
